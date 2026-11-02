@@ -6,8 +6,8 @@ console.log(myarr2[0]);
 //Array methods
  myArr.push(6);
 
- myArr.unshift(9);
- myArr.shift()
+ myArr.unshift(9); // add 9 in myArr
+ myArr.shift() //remove 9 from myArr
 
  console.log(myArr.includes(9));
  console.log(myArr.indexOf(9));
