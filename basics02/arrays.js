@@ -15,3 +15,18 @@ console.log(myarr2[0]);
  const newArr = myArr.join()
  console.log(myArr);
  console.log(typeof newArr);
+
+ //slice and splice
+
+ console.log("a", myHeros); //a [ 'spiderman', 'El', 'Ironman' ]
+
+ const myn1 = myHeros.slice(1, 3);
+
+ console.log(myn1); //[ 'El', 'Ironman' ]
+
+ const myn2 = ("b", myHeros);
+
+ const myn3 = myHeros.splice(1, 3);
+ console.log("c", myn3); //c [ 'El', 'Ironman' ]
+
+ console.log(myn2); //[ 'spiderman' ]
