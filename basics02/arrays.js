@@ -57,3 +57,12 @@ console.log(myarr2[0]);
 
  const all_new_heros = [...marvel_heros, ...dc_heros];
  console.log(all_new_heros);
+//  [
+//   'thor',
+//   'Ironman',
+//   'spiderman',
+//   [ 'superman', 'flash', 'batman' ],
+//   'superman',
+//   'flash',
+//   'batman'
+// ]
