@@ -23,3 +23,25 @@ const jsSym = {
 }
 
 console.log(typeof mySym); //symbol
+
+//for changes in object's key value -
+
+JsUser.email = "akshakhan@outlook.com" //email changed
+
+//for lock of any object -
+// Object.freeze(JsUser); //object freeze
+console.log(JsUser);
+JsUser.email = "aksha@google.com" //no changes in email....
+console.log(JsUser);
+
+//function add in object -
+
+JsUser.greeting = function() {
+    return "hello JS";
+}
+JsUser.greetingTwo = function() {
+    return `Hello Js user, ${this.name}`;
+}
+
+console.log(JsUser.greeting());
+console.log(JsUser.greetingTwo());
