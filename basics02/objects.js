@@ -19,6 +19,7 @@ console.log(JsUser);
 const mySym = Symbol("key1");
 const jsSym = {
     [mySym] : "myKey1"
+    //[symbol("key1")] : "myKey1"
 }
 
-console.log(typeof jsSym[mySym]);
+console.log(typeof mySym); //symbol
